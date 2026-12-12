@@ -1,0 +1,8 @@
+def check_even(x):
+    if(x%2==0):
+        print("True")
+    else:
+        print("False")
+x=int(input("enter a number "))
+check_even(x)
+    
