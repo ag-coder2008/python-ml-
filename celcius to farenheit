@@ -1,0 +1,2 @@
+temperature=int(input("temperature in celcius "))
+print("temperature in farenheit",(9/5)*temperature+32)
