@@ -1,0 +1,6 @@
+def simple_interest(p,r,t):
+    return p*r*t/100
+p=int(input("principle "))    
+r=int(input("rate")) 
+t=int(input("time"))
+print(simple_interest(p,r,t))
