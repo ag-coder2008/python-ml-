@@ -1,0 +1,6 @@
+integers=[12, 45, 23, 67, 34, 89, 10] 
+even=0
+for i in integers:
+    if(i%2==0):
+        even=even+1
+print(even)       
