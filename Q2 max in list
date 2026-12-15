@@ -1,0 +1,6 @@
+integers=[12, 45, 23, 67, 34, 89, 10]
+max=integers[0]
+for i in integers:
+    if max<i:
+        max=i
+print(max)        
