@@ -1,0 +1,6 @@
+words = ["apple", "elephant", "cat", "education", "dog", "orange"]
+word=[]
+for i in range(6):
+    if len(words[i])>5:
+        word.append(words[i])
+print(word)        
